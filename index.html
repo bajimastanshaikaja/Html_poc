@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HTML Elements Explorer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <span class="logo">&lt;/&gt; HTML Tags</span>
+ 
+</header>
+
+<div class="app">
+
+  <!-- LEFT: tag grid -->
+  <div class="left-panel">
+    <p class="panel-hint"> Click a tag name to see its description on the right</p>
+    <div class="tag-grid" id="tagGrid"></div>
+  </div>
+
+  <!-- RIGHT: info panel -->
+  <div class="right-panel" id="rightPanel">
+    <div class="welcome" id="welcome">
+      
+      <h2>Pick a Tag</h2>
+      <p>Select any HTML tag on the left to see what it does, its common attributes, and a code example.</p>
+    </div>
+
+    <div class="info-card" id="infoCard" style="display:none">
+      <div class="tag-header">
+        <span class="tag-name" id="tagName"></span>
+      </div>
+      <h2 id="elemTitle"></h2>
+      <p class="elem-desc" id="elemDesc"></p>
+
+      <div class="section-label">Common Attributes</div>
+      <div id="attrList"></div>
+
+      <div class="section-label">Code Example</div>
+      <div class="code-block">
+        <pre id="codeExample"></pre>
+      </div>
+
+
+    </div>
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
